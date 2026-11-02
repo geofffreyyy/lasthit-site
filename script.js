@@ -1,3 +1,6 @@
+/* LastHit site. No framework, no third party: copy in three languages, a demo streak, the film player and scroll reveals. */
+
+// Support, account deletion and privacy policy wording: kept exactly as published.
 const copy = {
   en: {
     navFeatures: "Features",
@@ -298,23 +301,360 @@ const copy = {
   }
 };
 
-// The levels shown on the phone, as in the app.
+// Marketing copy for the 2026 redesign. Merged over the published copy above.
+const pageCopy = {
+  en: {
+    mockHistory: "Hit history",
+    mockLevels: "All levels",
+    mockGroupMeta: "5 members · Max leads 👑",
+    mockGroup2: "Coffee Detox",
+    mockGroup2Meta: "3 members · You lead 👑",
+    mockTabHome: "Home",
+    mockTabGroups: "Groups",
+    mockTabFriends: "Friends",
+    skip: "Skip to content",
+    navLabel: "Main navigation",
+    brandLabel: "LastHit, back to top",
+    languageLabel: "Language",
+    navFilm: "The film",
+    navGet: "Get the app",
+    heroEyebrow: "Free on iPhone",
+    heroTitle: "Keep the streak <em>alive.</em>",
+    heroLede: "Your last cigarette, your last drink, your last soda: LastHit counts the time since the last one, down to the second, and turns it into a challenge with your friends.",
+    storeSmall: "Download on the",
+    ctaFilm: "Watch the film",
+    heroToastBody: "New level unlocked: Hot Streak 🔥",
+    mockNow: "now",
+    mockStatDays: "days",
+    mockStatBest: "best",
+    mockStatHits: "hits",
+    mockStatCities: "cities",
+    filmEyebrow: "The film",
+    filmTitle: "See it <em>in action.</em>",
+    filmPlay: "Play the film",
+    filmReplay: "Watch again",
+    filmPlayLabel: "Play the LastHit film, with sound",
+    filmReplayLabel: "Watch the LastHit film again, with sound",
+    filmNote: "With sound. Captions are available in the player.",
+    filmCaptions: "English",
+    chEyebrow: "Your challenge",
+    chTitle: "Pick the habit. <em>Hold out together.</em>",
+    chBody: "Smoking, drinking, sugar, screens, coffee: your group agrees on what it counts. LastHit starts the clock from the last one.",
+    habit1: "Smoking",
+    habit2: "Drinking",
+    habit3: "Sugar",
+    habit4: "Screens",
+    habit5: "Coffee",
+    habit6: "Your call",
+    stEyebrow: "The live streak",
+    stTitle: "Every second <em>counts.</em>",
+    stBody: "Days, hours, minutes and seconds since your last one, ticking live, with the next level always in sight.",
+    clockDays: "days",
+    lvEyebrow: "26 levels",
+    lvTitle: "From First Spark to <em>Hall of Fame.</em>",
+    lvBody: "Twenty-six levels, from your very first day to five years. Every new one gets a celebration.",
+    luKicker: "NEW LEVEL",
+    luName: "Zen Mode",
+    luSub: "30 days without a hit",
+    luButton: "Keep going 🔥",
+    ladderLabel: "All twenty-six levels, from day 0 to day 1,825.",
+    frEyebrow: "With friends",
+    frTitle: "Better <em>together.</em>",
+    frBody: "Start a private group, invite only who you want, and watch the podium move live. Who keeps the crown?",
+    tPodiumTitle: "The live podium",
+    tPodiumBody: "The longest streak wears the crown. The ranking moves with every hit.",
+    tSlipTitle: "Someone slips? The whole group knows.",
+    tSlipBody: "A notification goes out to the group, and a banner shows it in the app.",
+    groupName: "Smoke-Free Crew",
+    slipBody: "Sam just slipped 💥 after 2d 7h",
+    slipChat: "Max: Sam, 2 days… seriously? 😂",
+    tChatTitle: "Roast each other in the chat",
+    tChatBody: "Reactions, replies, photos and GIFs, with typing, seen and who's online.",
+    chat1: "Sam, 2 days… seriously? 😂",
+    chat2: "I own it 😅",
+    chat3: "Still holding 🔥 12 days",
+    tStatsTitle: "Stats, records, places",
+    tStatsBody: "Hits month by month, your best streak, your average gap and an optional map.",
+    chartTitle: "Monthly hits",
+    recBest: "Best streak",
+    recGap: "Average gap",
+    recDay: "Favorite day",
+    recDayValue: "Saturday",
+    glTitle: "One glance, <em>one tap.</em>",
+    tagsLabel: "Where your streak shows up",
+    tag1: "Home Screen widgets",
+    tag2: "Lock Screen",
+    tag3: "Dynamic Island",
+    tag4: "Live Activity",
+    tag5: "Siri & Shortcuts",
+    tag6: "Control Center",
+    pvTitle: "No ads. No tracking. <em>Nothing to sell.</em>",
+    pv1Title: "Your iCloud",
+    pv1Body: "Your data is stored on your device and in Apple's iCloud, and shared only with your groups and accepted friends.",
+    pv2Title: "Your choices",
+    pv2Body: "Private mode, place sharing, detailed stats, online status: you decide what your group sees.",
+    pv3Title: "No third parties",
+    pv3Body: "No advertising SDKs, no third-party analytics, no data brokers. Only GIF search goes through GIPHY.",
+    pvLink: "Read the privacy policy",
+    ctaTitle: "Ready? <em>Start the clock.</em>",
+    ctaBody: "Free on iPhone. Invite your friends and keep the streak alive.",
+    footerTagline: "Keep the streak alive.",
+    footerLabel: "Footer"
+  },
+  fr: {
+    mockHistory: "Historique",
+    mockLevels: "Tous les niveaux",
+    mockGroupMeta: "5 membres · Max en tête 👑",
+    mockGroup2: "Détox café",
+    mockGroup2Meta: "3 membres · Vous menez 👑",
+    mockTabHome: "Accueil",
+    mockTabGroups: "Groupes",
+    mockTabFriends: "Amis",
+    skip: "Aller au contenu",
+    navLabel: "Navigation principale",
+    brandLabel: "LastHit, retour en haut",
+    languageLabel: "Langue",
+    navFilm: "Le film",
+    navGet: "Télécharger",
+    heroEyebrow: "Gratuit sur iPhone",
+    heroTitle: "Gardez la flamme <em>allumée.</em>",
+    heroLede: "Votre dernière cigarette, votre dernier verre, votre dernier soda : LastHit compte le temps depuis la dernière fois, à la seconde près, et en fait un défi entre amis.",
+    storeSmall: "Télécharger dans l'",
+    ctaFilm: "Voir le film",
+    heroToastBody: "Nouveau niveau débloqué : Belle série 🔥",
+    mockNow: "maintenant",
+    mockStatDays: "jours",
+    mockStatBest: "record",
+    mockStatHits: "hits",
+    mockStatCities: "villes",
+    filmEyebrow: "Le film",
+    filmTitle: "Découvrez-la <em>en action.</em>",
+    filmPlay: "Lancer le film",
+    filmReplay: "Revoir le film",
+    filmPlayLabel: "Lancer le film de LastHit, avec le son",
+    filmReplayLabel: "Revoir le film de LastHit, avec le son",
+    filmNote: "Avec le son. Sous-titres disponibles dans le lecteur.",
+    filmCaptions: "Français",
+    chEyebrow: "Votre défi",
+    chTitle: "Choisissez l'habitude. <em>Tenez bon ensemble.</em>",
+    chBody: "Tabac, alcool, sucre, écrans, café : votre groupe se met d'accord sur ce qu'il compte. LastHit lance le chrono depuis la dernière fois.",
+    habit1: "Tabac",
+    habit2: "Alcool",
+    habit3: "Sucre",
+    habit4: "Écrans",
+    habit5: "Café",
+    habit6: "Au choix",
+    stEyebrow: "La série en direct",
+    stTitle: "Chaque seconde <em>compte.</em>",
+    stBody: "Jours, heures, minutes et secondes depuis la dernière fois, en direct, avec le prochain niveau toujours en ligne de mire.",
+    clockDays: "jours",
+    lvEyebrow: "26 niveaux",
+    lvTitle: "De Première étincelle au <em>Panthéon.</em>",
+    lvBody: "Vingt-six niveaux, du tout premier jour jusqu'à cinq ans. Chaque nouveau niveau se fête.",
+    luKicker: "NOUVEAU NIVEAU",
+    luName: "Mode zen",
+    luSub: "30 jours sans hit",
+    luButton: "On continue 🔥",
+    ladderLabel: "Les vingt-six niveaux, du jour 0 au jour 1 825.",
+    frEyebrow: "Entre amis",
+    frTitle: "C'est mieux <em>à plusieurs.</em>",
+    frBody: "Créez un groupe privé, invitez qui vous voulez et regardez le podium bouger en direct. Qui garde la couronne ?",
+    tPodiumTitle: "Le podium en direct",
+    tPodiumBody: "La plus longue série porte la couronne. Le classement bouge à chaque hit.",
+    tSlipTitle: "Quelqu'un craque ? Tout le groupe le sait.",
+    tSlipBody: "Une notification part vers le groupe, et une bannière l'annonce dans l'app.",
+    groupName: "Zéro clope",
+    slipBody: "Sam vient de craquer 💥 après 2 j 7 h",
+    slipChat: "Max : Sam, 2 jours… sérieux ? 😂",
+    tChatTitle: "Chambrez-vous dans le chat",
+    tChatBody: "Réactions, réponses, photos et GIF, avec « écrit… », « vu » et qui est en ligne.",
+    chat1: "Sam, 2 jours… sérieux ? 😂",
+    chat2: "J'assume 😅",
+    chat3: "Je tiens toujours 🔥 12 jours",
+    tStatsTitle: "Stats, records, lieux",
+    tStatsBody: "Les hits mois par mois, votre meilleure série, l'écart moyen et une carte facultative.",
+    chartTitle: "Hits par mois",
+    recBest: "Meilleure série",
+    recGap: "Écart moyen",
+    recDay: "Jour favori",
+    recDayValue: "Samedi",
+    glTitle: "Un coup d'œil, <em>un geste.</em>",
+    tagsLabel: "Où votre série apparaît",
+    tag1: "Widgets d'accueil",
+    tag2: "Écran verrouillé",
+    tag3: "Dynamic Island",
+    tag4: "Live Activity",
+    tag5: "Siri et Raccourcis",
+    tag6: "Centre de contrôle",
+    pvTitle: "Sans pub. Sans pistage. <em>Rien à vendre.</em>",
+    pv1Title: "Votre iCloud",
+    pv1Body: "Vos données sont stockées sur votre appareil et dans iCloud, et partagées seulement avec vos groupes et vos amis acceptés.",
+    pv2Title: "Vos choix",
+    pv2Body: "Mode privé, partage des lieux, stats détaillées, statut en ligne : vous décidez de ce que voit votre groupe.",
+    pv3Title: "Aucun tiers",
+    pv3Body: "Aucun SDK publicitaire, aucun outil d'analyse tiers, aucun courtier en données. Seule la recherche de GIF passe par GIPHY.",
+    pvLink: "Lire la politique de confidentialité",
+    ctaTitle: "Prêt ? <em>Lancez le chrono.</em>",
+    ctaBody: "Gratuit sur iPhone. Invitez vos amis et gardez la flamme allumée.",
+    footerTagline: "Gardez la flamme allumée.",
+    footerLabel: "Pied de page"
+  },
+  es: {
+    mockHistory: "Historial",
+    mockLevels: "Todos los niveles",
+    mockGroupMeta: "5 miembros · Max lidera 👑",
+    mockGroup2: "Detox de café",
+    mockGroup2Meta: "3 miembros · Tú lideras 👑",
+    mockTabHome: "Inicio",
+    mockTabGroups: "Grupos",
+    mockTabFriends: "Amigos",
+    skip: "Ir al contenido",
+    navLabel: "Navegación principal",
+    brandLabel: "LastHit, volver arriba",
+    languageLabel: "Idioma",
+    navFilm: "La película",
+    navGet: "Descargar",
+    heroEyebrow: "Gratis en iPhone",
+    heroTitle: "Mantén viva <em>la racha.</em>",
+    heroLede: "Tu último cigarrillo, tu última copa, tu último refresco: LastHit cuenta el tiempo desde la última vez, al segundo, y lo convierte en un reto con tus amigos.",
+    storeSmall: "Descárgalo en el",
+    ctaFilm: "Ver la película",
+    heroToastBody: "Nuevo nivel desbloqueado: Racha caliente 🔥",
+    mockNow: "ahora",
+    mockStatDays: "días",
+    mockStatBest: "récord",
+    mockStatHits: "hits",
+    mockStatCities: "ciudades",
+    filmEyebrow: "La película",
+    filmTitle: "Mírala <em>en acción.</em>",
+    filmPlay: "Ver la película",
+    filmReplay: "Volver a verla",
+    filmPlayLabel: "Ver la película de LastHit, con sonido (en inglés)",
+    filmReplayLabel: "Volver a ver la película de LastHit, con sonido (en inglés)",
+    filmNote: "Narrada en inglés, con subtítulos en inglés disponibles en el reproductor.",
+    filmCaptions: "English",
+    chEyebrow: "Tu reto",
+    chTitle: "Elige el hábito. <em>Aguantad juntos.</em>",
+    chBody: "Tabaco, alcohol, azúcar, pantallas, café: tu grupo decide qué cuenta. LastHit pone el reloj en marcha desde la última vez.",
+    habit1: "Tabaco",
+    habit2: "Alcohol",
+    habit3: "Azúcar",
+    habit4: "Pantallas",
+    habit5: "Café",
+    habit6: "Lo que quieras",
+    stEyebrow: "La racha en vivo",
+    stTitle: "Cada segundo <em>cuenta.</em>",
+    stBody: "Días, horas, minutos y segundos desde la última vez, en vivo, con el siguiente nivel siempre a la vista.",
+    clockDays: "días",
+    lvEyebrow: "26 niveles",
+    lvTitle: "De Primera chispa al <em>Salón de la fama.</em>",
+    lvBody: "Veintiséis niveles, desde tu primer día hasta los cinco años. Cada nuevo nivel se celebra.",
+    luKicker: "NUEVO NIVEL",
+    luName: "Modo zen",
+    luSub: "30 días sin un hit",
+    luButton: "¡A seguir! 🔥",
+    ladderLabel: "Los veintiséis niveles, del día 0 al día 1825.",
+    frEyebrow: "Con amigos",
+    frTitle: "Mejor <em>juntos.</em>",
+    frBody: "Crea un grupo privado, invita solo a quien quieras y mira cómo se mueve el podio en vivo. ¿Quién se queda la corona?",
+    tPodiumTitle: "El podio en vivo",
+    tPodiumBody: "La racha más larga lleva la corona. La clasificación se mueve con cada hit.",
+    tSlipTitle: "¿Alguien cae? Todo el grupo lo sabe.",
+    tSlipBody: "Una notificación llega a todo el grupo, y un aviso lo muestra en la app.",
+    groupName: "Cero humo",
+    slipBody: "Sam acaba de caer 💥 tras 2 d 7 h",
+    slipChat: "Max: Sam, ¿2 días… en serio? 😂",
+    tChatTitle: "Pícate con ellos en el chat",
+    tChatBody: "Reacciones, respuestas, fotos y GIF, con «escribiendo…», «visto» y quién está en línea.",
+    chat1: "Sam, ¿2 días… en serio? 😂",
+    chat2: "Lo asumo 😅",
+    chat3: "Sigo aguantando 🔥 12 días",
+    tStatsTitle: "Estadísticas, récords, lugares",
+    tStatsBody: "Los hits mes a mes, tu mejor racha, el intervalo medio y un mapa opcional.",
+    chartTitle: "Hits al mes",
+    recBest: "Mejor racha",
+    recGap: "Intervalo medio",
+    recDay: "Día favorito",
+    recDayValue: "Sábado",
+    glTitle: "Un vistazo, <em>un toque.</em>",
+    tagsLabel: "Dónde aparece tu racha",
+    tag1: "Widgets de inicio",
+    tag2: "Pantalla bloqueada",
+    tag3: "Dynamic Island",
+    tag4: "Live Activity",
+    tag5: "Siri y Atajos",
+    tag6: "Centro de control",
+    pvTitle: "Sin anuncios. Sin rastreo. <em>Nada que vender.</em>",
+    pv1Title: "Tu iCloud",
+    pv1Body: "Tus datos se guardan en tu dispositivo y en iCloud de Apple, y solo se comparten con tus grupos y tus amigos aceptados.",
+    pv2Title: "Tus opciones",
+    pv2Body: "Modo privado, compartir lugares, estadísticas detalladas, estado en línea: tú decides qué ve tu grupo.",
+    pv3Title: "Sin terceros",
+    pv3Body: "Sin SDK de publicidad, sin análisis de terceros, sin intermediarios de datos. Solo la búsqueda de GIF pasa por GIPHY.",
+    pvLink: "Leer la política de privacidad",
+    ctaTitle: "¿Listo? <em>Pon el reloj en marcha.</em>",
+    ctaBody: "Gratis en iPhone. Invita a tus amigos y mantén viva la racha.",
+    footerTagline: "Mantén viva la racha.",
+    footerLabel: "Pie de página"
+  }
+};
+for (const lang of Object.keys(copy)) Object.assign(copy[lang], pageCopy[lang]);
+
+// The app's own level table (LastHitModels.swift): 26 levels, from day 0 to day 1825.
 const levels = [
-  { days: 7, en: "Hot Streak", fr: "Belle série", es: "Racha caliente" },
-  { days: 14, en: "Temptation Dodger", fr: "Esquiveur de tentations", es: "Esquiva-tentaciones" },
-  { days: 21, en: "Focus Apprentice", fr: "Apprenti du focus", es: "Aprendiz del enfoque" }
-];
+  [0, "Garbage", "Déchet", "Basura"],
+  [1, "First Spark", "Première étincelle", "Primera chispa"],
+  [3, "Warming Up", "Échauffement", "Calentando"],
+  [7, "Hot Streak", "Belle série", "Racha caliente"],
+  [14, "Temptation Dodger", "Esquiveur de tentations", "Esquiva-tentaciones"],
+  [21, "Focus Apprentice", "Apprenti du focus", "Aprendiz del enfoque"],
+  [30, "Zen Mode", "Mode zen", "Modo zen"],
+  [40, "Calm Strategist", "Stratège du calme", "Estratega de la calma"],
+  [50, "Patience Pro", "Pro de la patience", "Pro de la paciencia"],
+  [60, "Streak Artist", "Artiste de la série", "Artista de la racha"],
+  [75, "Temptation Tamer", "Dompteur de tentations", "Domador de tentaciones"],
+  [90, "Self-Control Master", "Maître du self-control", "Maestro del autocontrol"],
+  [120, "Cool-Headed Boss", "Boss au sang-froid", "Jefe de sangre fría"],
+  [150, "Legend in Training", "Légende en formation", "Leyenda en formación"],
+  [195, "Streak Wizard", "Sorcier de la série", "Mago de la racha"],
+  [240, "Calm Prodigy", "Prodige du calme", "Prodigio de la calma"],
+  [300, "Temptation Titan", "Titan de la tentation", "Titán de la tentación"],
+  [365, "One-Year Wonder", "Prodige d'un an", "Prodigio de un año"],
+  [455, "Monk Mode", "Mode moine", "Modo monje"],
+  [545, "Unshakable", "Inébranlable", "Inquebrantable"],
+  [730, "Two-Year Myth", "Mythe de deux ans", "Mito de dos años"],
+  [910, "Cosmic Patience", "Patience cosmique", "Paciencia cósmica"],
+  [1095, "Peak Self-Control", "Self-control ultime", "Autocontrol supremo"],
+  [1275, "Off the Charts", "Hors catégorie", "Fuera de escala"],
+  [1460, "Living Legend", "Légende vivante", "Leyenda viva"],
+  [1825, "Hall of Fame", "Panthéon", "Salón de la fama"]
+].map(([days, en, fr, es]) => ({ days, en, fr, es }));
+
+const LANGS = ["en", "fr", "es"];
 const dayWords = { en: ["day", "days"], fr: ["jour", "jours"], es: ["día", "días"] };
+const hourWords = { en: ["hour", "hours"], fr: ["heure", "heures"], es: ["hora", "horas"] };
 const shortDay = { en: "d", fr: " j", es: " d" };
+const shortHour = { en: "h", fr: " h", es: " h" };
+const months = {
+  en: ["May", "Jun", "Jul", "Aug", "Sep", "Oct"],
+  fr: ["mai", "juin", "juil.", "août", "sept.", "oct."],
+  es: ["may", "jun", "jul", "ago", "sep", "oct"]
+};
+const lockDate = { en: "Monday, November 2", fr: "lundi 2 novembre", es: "lunes, 2 de noviembre" };
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 let language = "en";
 
-// The demo streak started 12 days, 4 hours and 26 minutes before the page opened.
+/* ---------------- Demo streak ----------------
+ * An invented streak that started 12 days, 4 hours and 26 minutes before the page opened. */
 const demoStart = Date.now() - ((12 * 24 + 4) * 3600 + 26 * 60) * 1000;
 const pad = (value) => String(value).padStart(2, "0");
-const setText = (id, value) => {
-  const element = document.getElementById(id);
-  if (element && element.textContent !== value) element.textContent = value;
-};
+const demo = {};
+document.querySelectorAll("[data-demo]").forEach((element) => {
+  (demo[element.dataset.demo] ||= []).push(element);
+});
+function show(key, value) {
+  for (const element of demo[key] || []) if (element.textContent !== value) element.textContent = value;
+}
 
 function tick() {
   const total = Math.floor((Date.now() - demoStart) / 1000);
@@ -323,52 +663,214 @@ function tick() {
   const minutes = Math.floor((total % 3600) / 60);
   const seconds = total % 60;
   const word = dayWords[language][days === 1 || (language === "fr" && days < 2) ? 0 : 1];
-  setText("demo-days", String(days));
-  setText("demo-days-label", word);
-  setText("demo-h", pad(hours));
-  setText("demo-m", pad(minutes));
-  setText("demo-s", pad(seconds));
-  setText("demo-widget", String(days));
-  setText("demo-widget-label", word);
-  setText("demo-island", `${days}${shortDay[language]}`);
+  show("days", String(days));
+  show("daysLabel", word);
+  show("h", pad(hours));
+  show("m", pad(minutes));
+  show("s", pad(seconds));
+  show("island", `${days}${shortDay[language]}`);
+  show("clock", `${pad(hours)}:${pad(minutes)}:${pad(seconds)}`);
 
   const current = [...levels].reverse().find((level) => days >= level.days) || levels[0];
   const next = levels.find((level) => days < level.days) || levels[levels.length - 1];
-  setText("demo-level", current[language]);
-  setText("demo-level-2", current[language]);
-  setText("demo-next", next[language]);
-  const leftSeconds = Math.max(0, next.days * 86400 - total);
-  setText("demo-left", `${Math.floor(leftSeconds / 86400)}${shortDay[language]} ${Math.floor((leftSeconds % 86400) / 3600)}${language === "en" ? "h" : " h"}`);
-  const span = (next.days - current.days) * 86400;
-  const done = Math.min(1, Math.max(0, (total - current.days * 86400) / span));
-  const bar = document.getElementById("demo-bar");
-  if (bar) bar.style.width = `${Math.round(done * 1000) / 10}%`;
+  show("level", current[language]);
+  show("next", next[language]);
+  const left = Math.max(0, next.days * 86400 - total);
+  show("left", `${Math.floor(left / 86400)}${shortDay[language]} ${Math.floor((left % 86400) / 3600)}${shortHour[language]}`);
+  const done = Math.min(1, Math.max(0, (total - current.days * 86400) / ((next.days - current.days) * 86400)));
+  for (const bar of demo.bar || []) bar.style.transform = `scaleX(${done.toFixed(4)})`;
 
-  const hourWords = { en: ["hour", "hours"], fr: ["heure", "heures"], es: ["hora", "horas"] };
   const hourWord = hourWords[language][hours === 1 ? 0 : 1];
   const joiner = { en: ", ", fr: " et ", es: " y " }[language];
-  setText("demo-relative", `${days} ${word}${joiner}${hours} ${hourWord}`);
+  show("relative", `${days} ${word}${joiner}${hours} ${hourWord}`);
+  show("date", lockDate[language]);
 }
 
-function setLanguage(selected) {
-  language = copy[selected] ? selected : "en";
+/* ---------------- Level ladder ---------------- */
+const ladderRows = [document.getElementById("ladder-a"), document.getElementById("ladder-b")];
+function renderLadder() {
+  const unit = { en: "Day", fr: "Jour", es: "Día" }[language];
+  const halves = [levels.slice(0, 13), levels.slice(13)];
+  ladderRows.forEach((row, index) => {
+    if (!row) return;
+    const chips = halves[index].map((level) => {
+      const hot = level.days === 30 ? " hot" : "";
+      return `<span class="rung${hot}"><small>${unit} ${level.days}</small><b>${level[language]}</b></span>`;
+    }).join("");
+    // Two copies make the loop seamless; the second is hidden from layout when motion is reduced.
+    row.innerHTML = `<div class="ladder-track"><div class="ladder-set">${chips}</div><div class="ladder-set dup">${chips}</div></div>`;
+  });
+}
+
+/* ---------------- Language ---------------- */
+function setLanguage(selected, remember) {
+  language = LANGS.includes(selected) ? selected : "en";
+  const strings = copy[language];
   document.documentElement.dataset.language = language;
   document.documentElement.lang = language;
   document.querySelectorAll("[data-copy]").forEach((element) => {
-    const value = copy[language][element.dataset.copy];
+    const value = strings[element.dataset.copy];
     if (value) element.textContent = value;
+  });
+  // Our own strings, with <em> for the accent words: never user input.
+  document.querySelectorAll("[data-copy-html]").forEach((element) => {
+    const value = strings[element.dataset.copyHtml];
+    if (value) element.innerHTML = value;
+  });
+  document.querySelectorAll("[data-copy-attr]").forEach((element) => {
+    const [attribute, key] = element.dataset.copyAttr.split(":");
+    if (strings[key]) element.setAttribute(attribute, strings[key]);
+  });
+  document.querySelectorAll("[data-month]").forEach((element) => {
+    element.textContent = months[language][Number(element.dataset.month)];
+  });
+  // Fixed durations in the mock-ups ("days,hours"), written the way the app
+  // writes them: 12d 4h, 12 j 4 h, 12 d 4 h.
+  document.querySelectorAll("[data-span]").forEach((element) => {
+    const [days, hours] = element.dataset.span.split(",");
+    element.textContent = `${days}${shortDay[language]}` +
+      (hours === undefined ? "" : ` ${hours}${shortHour[language]}`);
   });
   document.querySelectorAll("[data-language-button]").forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.languageButton === language));
   });
-  try { localStorage.setItem("lasthit-language", language); } catch (error) { /* private mode */ }
+  if (remember) {
+    try { localStorage.setItem("lasthit-language", language); } catch (error) { /* private mode */ }
+  }
+  renderLadder();
+  film.setLanguage(language);
   tick();
 }
 
-document.querySelectorAll("[data-language-button]").forEach((button) => {
-  button.addEventListener("click", () => setLanguage(button.dataset.languageButton));
+/* ---------------- Film ----------------
+ * Never autoplayed and nothing fetched before the click: the video has no source until then.
+ * The orientation is read at the click, so a phone turned upright before pressing play gets the upright cut.
+ * Spanish visitors get the English film: it exists in English and French only. */
+const film = (() => {
+  const frame = document.getElementById("film-frame");
+  const video = document.getElementById("film-video");
+  const playButton = document.getElementById("film-play");
+  const label = frame ? frame.querySelector("[data-film-label]") : null;
+  const posters = frame ? frame.querySelectorAll("[data-film-poster]") : [];
+  const portrait = window.matchMedia("(orientation: portrait)");
+  let filmLanguage = "en";
+  let loaded = null;
+  let state = "idle";
+
+  function setState(next) {
+    state = next;
+    if (!frame) return;
+    frame.dataset.state = next;
+    const playing = next === "playing";
+    video.controls = playing;
+    video.tabIndex = playing ? 0 : -1;
+    video.setAttribute("aria-hidden", String(!playing));
+    const cover = document.getElementById("film-cover");
+    if (cover) cover.inert = playing;
+    const ended = next === "ended";
+    if (label) label.textContent = copy[language][ended ? "filmReplay" : "filmPlay"];
+    playButton.setAttribute("aria-label", copy[language][ended ? "filmReplayLabel" : "filmPlayLabel"]);
+  }
+
+  function reset() {
+    if (!video) return;
+    video.pause();
+    video.removeAttribute("src");
+    video.querySelectorAll("track").forEach((track) => track.remove());
+    video.load();
+    loaded = null;
+    setState("idle");
+  }
+
+  function start() {
+    if (!video) return;
+    const orientation = portrait.matches ? "portrait" : "landscape";
+    const key = `${filmLanguage}-${orientation}`;
+    if (loaded !== key) {
+      loaded = key;
+      video.querySelectorAll("track").forEach((track) => track.remove());
+      video.src = `./films/${key}.mp4`;
+      const track = document.createElement("track");
+      track.kind = "captions";
+      track.src = `./films/${filmLanguage}.vtt`;
+      track.srclang = filmLanguage;
+      track.label = filmLanguage === "fr" ? "Français" : "English";
+      video.appendChild(track);
+    } else if (video.ended) {
+      video.currentTime = 0;
+    }
+    setState("playing");
+    // Called inside the click, which is what lets it play with sound.
+    const attempt = video.play();
+    if (attempt) attempt.catch(() => setState("idle"));
+    requestAnimationFrame(() => video.focus({ preventScroll: true }));
+  }
+
+  if (video) {
+    video.addEventListener("ended", () => setState("ended"));
+    video.addEventListener("play", () => { if (state !== "playing") setState("playing"); });
+    playButton.addEventListener("click", start);
+  }
+
+  return {
+    start,
+    setLanguage(lang) {
+      const next = lang === "fr" ? "fr" : "en";
+      posters.forEach((poster) => {
+        const file = `./films/${next}-poster-${poster.dataset.filmPoster}.jpg`;
+        if (poster.tagName === "SOURCE") poster.srcset = file; else poster.src = file;
+      });
+      if (next !== filmLanguage) {
+        filmLanguage = next;
+        if (loaded) reset();
+      }
+      if (state !== "playing") setState(state);
+    }
+  };
+})();
+
+document.querySelectorAll("[data-play-film]").forEach((link) => {
+  link.addEventListener("click", (event) => {
+    const frame = document.getElementById("film-frame");
+    if (!frame) return;
+    event.preventDefault();
+    film.start();
+    frame.scrollIntoView({ behavior: reduceMotion.matches ? "auto" : "smooth", block: "center" });
+  });
 });
 
+/* ---------------- Scroll reveals and header ---------------- */
+// The hero is the first screen, so it always shows on load. A phone that is
+// only partly on screen would otherwise wait for a scroll.
+requestAnimationFrame(() => {
+  document.querySelectorAll(".hero [data-reveal]").forEach((element) => element.classList.add("in"));
+});
+const revealed = document.querySelectorAll("[data-reveal]:not(.hero [data-reveal])");
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("in");
+        observer.unobserve(entry.target);
+      }
+    }
+  }, { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
+  revealed.forEach((element) => observer.observe(element));
+} else {
+  revealed.forEach((element) => element.classList.add("in"));
+}
+
+const header = document.getElementById("site-header");
+const onScroll = () => header && header.classList.toggle("scrolled", window.scrollY > 8);
+window.addEventListener("scroll", onScroll, { passive: true });
+onScroll();
+
+/* ---------------- Start ---------------- */
+document.querySelectorAll("[data-language-button]").forEach((button) => {
+  button.addEventListener("click", () => setLanguage(button.dataset.languageButton, true));
+});
+
+const fromQuery = new URLSearchParams(window.location.search).get("lang");
 let savedLanguage = null;
 try { savedLanguage = localStorage.getItem("lasthit-language"); } catch (error) { /* private mode */ }
 const browserLanguage = (() => {
@@ -377,5 +879,18 @@ const browserLanguage = (() => {
   if (value.startsWith("es")) return "es";
   return "en";
 })();
-setLanguage(savedLanguage || browserLanguage);
+setLanguage(LANGS.includes(fromQuery) ? fromQuery : savedLanguage || browserLanguage, false);
 setInterval(tick, 1000);
+
+// privacy.html, support.html and delete-account.html send people to a section
+// here. Land on it at once, after the copy above has settled the layout,
+// rather than trusting a smooth scroll that started before it did.
+const landing = (() => {
+  try { return document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (error) { return null; }
+})();
+if (landing) {
+  const root = document.documentElement;
+  root.style.scrollBehavior = "auto";
+  landing.scrollIntoView();
+  requestAnimationFrame(() => { root.style.scrollBehavior = ""; });
+}

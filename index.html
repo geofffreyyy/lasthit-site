@@ -3,187 +3,411 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#120b08">
+  <meta name="theme-color" content="#0e0806">
   <title>LastHit – Keep the streak alive</title>
-  <meta name="description" content="LastHit counts the time since your last hit. Challenge your friends, climb the levels and keep the crown. Free on iPhone, no ads, no tracking.">
+  <meta name="description" content="LastHit counts the time since your last one, down to the second, and turns it into a challenge with your friends: a live podium, 26 levels, a group chat and widgets. Free on iPhone, no ads, no tracking.">
+  <meta property="og:type" content="website">
   <meta property="og:title" content="LastHit – Keep the streak alive">
-  <meta property="og:description" content="Challenge your friends, climb the levels and keep the crown. Free on iPhone.">
+  <meta property="og:description" content="The time since your last one, down to the second, shared with your friends. Free on iPhone, no ads, no tracking.">
   <meta property="og:image" content="https://geofffreyyy.github.io/lasthit-site/assets/last-hit-icon.png">
+  <meta property="og:url" content="https://geofffreyyy.github.io/lasthit-site/">
   <meta name="apple-itunes-app" content="app-id=6785927095">
+  <link rel="canonical" href="https://geofffreyyy.github.io/lasthit-site/">
   <link rel="icon" type="image/png" href="./assets/favicon-64.png">
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
   <link rel="stylesheet" href="./styles.css">
+  <script>document.documentElement.classList.add("js");</script>
   <script src="./script.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav content" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="LastHit">
-        <img src="./assets/icon-rounded-256.png" alt="" width="36" height="36">
+  <a class="skip-link" href="#main" data-copy="skip">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <nav class="nav wrap" aria-label="Main navigation" data-copy-attr="aria-label:navLabel">
+      <a class="brand" href="#top" aria-label="LastHit, back to top" data-copy-attr="aria-label:brandLabel">
+        <img src="./assets/icon-rounded-256.png" alt="" width="34" height="34">
         <span>LastHit</span>
       </a>
       <div class="nav-links">
+        <a href="#film" data-copy="navFilm">The film</a>
         <a href="#features" data-copy="navFeatures">Features</a>
         <a href="#support" data-copy="navSupport">Support</a>
         <a href="#privacy" data-copy="navPrivacy">Privacy</a>
       </div>
-      <div class="language-switch" role="group" aria-label="Language">
-        <button type="button" data-language-button="en" aria-pressed="true">EN</button>
-        <button type="button" data-language-button="fr" aria-pressed="false">FR</button>
-        <button type="button" data-language-button="es" aria-pressed="false">ES</button>
+      <div class="nav-end">
+        <div class="language-switch" role="group" aria-label="Language" data-copy-attr="aria-label:languageLabel">
+          <button type="button" data-language-button="en" aria-pressed="true" lang="en">EN</button>
+          <button type="button" data-language-button="fr" aria-pressed="false" lang="fr">FR</button>
+          <button type="button" data-language-button="es" aria-pressed="false" lang="es">ES</button>
+        </div>
+        <a class="nav-get" href="https://apps.apple.com/app/id6785927095" data-copy="navGet">Get the app</a>
       </div>
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="content hero-grid">
-        <div class="hero-text">
-          <p class="pill" data-copy="heroEyebrow">New · LastHit 1.4</p>
-          <h1 data-copy="heroTitle">Keep the streak alive.</h1>
-          <p class="lede" data-copy="heroLede">LastHit counts the time since your last hit. Challenge your friends, climb the levels and keep the crown.</p>
-          <div class="actions">
-            <a class="button primary" href="https://apps.apple.com/app/id6785927095">
-              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.3 0 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.2zM13.9 5.3c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>
-              <span data-copy="ctaStore">Download on the App Store</span>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="pill" data-reveal><span class="pill-dot" aria-hidden="true"></span><span data-copy="heroEyebrow">Free on iPhone</span></p>
+          <h1 id="hero-title" class="display" data-reveal data-copy-html="heroTitle">Keep the streak <em>alive.</em></h1>
+          <p class="lede" data-reveal data-copy="heroLede">Your last cigarette, your last drink, your last soda: LastHit counts the time since the last one, down to the second, and turns it into a challenge with your friends.</p>
+          <div class="actions" data-reveal>
+            <a class="button store" href="https://apps.apple.com/app/id6785927095">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.3 0 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.2zM13.9 5.3c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>
+              <span class="store-text"><small data-copy="storeSmall">Download on the</small><b>App Store</b></span>
             </a>
-            <a class="button ghost" href="#features" data-copy="ctaFeatures">See the features</a>
+            <a class="button ghost" href="#film" data-play-film>
+              <span class="play-dot" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></svg></span>
+              <span data-copy="ctaFilm">Watch the film</span>
+            </a>
           </div>
-          <p class="note" data-copy="heroNote">Free · iPhone · No ads, no tracking</p>
+          <p class="note" data-reveal data-copy="heroNote">Free · iPhone · No ads, no tracking</p>
         </div>
 
         <div class="hero-visual" aria-hidden="true">
-          <div class="phone">
-            <div class="island"><span class="island-flame"></span><span class="island-time" id="demo-island">12d</span></div>
-            <div class="screen">
-              <div class="screen-title">LastHit</div>
+          <div class="device device-hero" data-reveal>
+            <div class="device-island"><span class="isl-flame"></span><span class="isl-time" data-demo="island">12d</span></div>
+            <div class="device-screen app-home">
+              <div class="status"><b>9:41</b><span class="status-icons"><i></i><i></i><i></i></span></div>
+              <div class="app-head"><b>LastHit</b><span class="avatar a-pink sm">L</span></div>
               <div class="streak-card">
-                <span class="level-chip"><svg viewBox="0 0 24 24" width="13" height="13"><path fill="currentColor" d="M3 18h18l-1.6-9-4.4 3.5L12 6l-3 6.5L4.6 9z"/></svg><span id="demo-level">Hot Streak</span></span>
+                <span class="chip-level"><svg viewBox="0 0 24 24" width="11" height="11"><path fill="currentColor" d="M12 2c1 3.5 5 5.4 5 10a5 5 0 0 1-10 0c0-2.2 1.2-3.6 2.2-4.6.2 1.6.9 2.6 1.8 3.1C11 8 11.6 4.6 12 2z"/></svg><span data-demo="level">Hot Streak</span></span>
                 <p class="mini-label" data-copy="mockLive">LIVE STREAK</p>
-                <div class="days"><span id="demo-days">12</span><small id="demo-days-label">days</small></div>
+                <div class="days"><b data-demo="days">12</b><small data-demo="daysLabel">days</small></div>
                 <div class="units">
-                  <div><b id="demo-h">04</b><span data-copy="mockHours">hours</span></div>
-                  <div><b id="demo-m">26</b><span data-copy="mockMinutes">minutes</span></div>
-                  <div><b id="demo-s">08</b><span data-copy="mockSeconds">seconds</span></div>
+                  <div><b data-demo="h">04</b><span data-copy="mockHours">hours</span></div>
+                  <div><b data-demo="m">26</b><span data-copy="mockMinutes">minutes</span></div>
+                  <div><b data-demo="s">08</b><span data-copy="mockSeconds">seconds</span></div>
                 </div>
-                <div class="next"><span data-copy="mockNext">NEXT LEVEL</span><span id="demo-left">1d 19h</span></div>
-                <p class="next-name" id="demo-next">Temptation Dodger</p>
-                <div class="bar"><i id="demo-bar"></i></div>
+                <div class="next-row"><span data-copy="mockNext">NEXT LEVEL</span><span data-demo="left">1d 19h</span></div>
+                <p class="next-name" data-demo="next">Temptation Dodger</p>
+                <div class="bar"><i data-demo="bar"></i></div>
               </div>
-              <div class="log-button"><svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg><span data-copy="mockLog">Log a hit</span></div>
+              <div class="log-button"><svg viewBox="0 0 24 24" width="14" height="14"><path fill="currentColor" d="M11 4h2v7h7v2h-7v7h-2v-7H4v-2h7z"/></svg><span data-copy="mockLog">Log a hit</span></div>
+              <div class="mini-stats">
+                <div><b>12</b><span data-copy="mockStatDays">days</span></div>
+                <div><b data-span="12,4">12d 4h</b><span data-copy="mockStatBest">best</span></div>
+                <div><b>34</b><span data-copy="mockStatHits">hits</span></div>
+                <div><b>3</b><span data-copy="mockStatCities">cities</span></div>
+              </div>
+              <div class="quick-tiles">
+                <span><i>🕘</i><b data-copy="mockHistory">Hit history</b></span>
+                <span><i>🏅</i><b data-copy="mockLevels">All levels</b></span>
+              </div>
+              <div class="group-row">
+                <span class="stack"><i class="avatar a-orange">M</i><i class="avatar a-pink">L</i><i class="avatar a-blue">T</i></span>
+                <span class="group-meta"><b data-copy="groupName">Smoke-Free Crew</b><small data-copy="mockGroupMeta">5 members · Max leads 👑</small></span>
+              </div>
+              <div class="group-row">
+                <span class="stack"><i class="avatar a-pink">L</i><i class="avatar a-green">S</i><i class="avatar a-blue">T</i></span>
+                <span class="group-meta"><b data-copy="mockGroup2">Coffee Detox</b><small data-copy="mockGroup2Meta">3 members · You lead 👑</small></span>
+              </div>
+              <div class="tabbar">
+                <span class="on"><svg viewBox="0 0 24 24" width="15" height="15"><path fill="currentColor" d="M12 3 3 10.5V21h6v-6h6v6h6V10.5z"/></svg><b data-copy="mockTabHome">Home</b></span>
+                <span><svg viewBox="0 0 24 24" width="15" height="15"><path fill="currentColor" d="M8 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zm8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 19c0-3.3 2.7-6 6-6s6 2.7 6 6v1H2zm13.5 1v-1c0-1.9-.7-3.6-1.9-4.9A5 5 0 0 1 22 18.5V20z"/></svg><b data-copy="mockTabGroups">Groups</b></span>
+                <span><svg viewBox="0 0 24 24" width="15" height="15"><path fill="currentColor" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-8 8c0-3.3 3.6-6 8-6s8 2.7 8 6v1H4z"/></svg><b data-copy="mockTabFriends">Friends</b></span>
+              </div>
             </div>
           </div>
-          <div class="widget">
-            <div class="widget-ring"><img src="./assets/icon-rounded-256.png" alt="" width="44" height="44"></div>
-            <div>
-              <b id="demo-widget">12</b>
-              <span id="demo-widget-label">days</span>
+
+          <div class="float float-toast" data-reveal>
+            <span class="app-dot"><img src="./assets/icon-rounded-256.png" alt="" width="34" height="34"></span>
+            <div><b>LastHit</b><small data-copy="heroToastBody">New level unlocked: Hot Streak 🔥</small></div>
+            <time data-copy="mockNow">now</time>
+          </div>
+
+          <div class="float float-widget" data-reveal>
+            <div class="ring"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" /><circle class="ring-fill" cx="22" cy="22" r="18" pathLength="100" /></svg><img src="./assets/icon-rounded-256.png" alt="" width="26" height="26"></div>
+            <div><b data-demo="days">12</b><span data-demo="daysLabel">days</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Film -->
+    <section class="film-section" id="film" aria-labelledby="film-title">
+      <div class="wrap">
+        <div class="section-head center" data-reveal>
+          <p class="eyebrow" data-copy="filmEyebrow">The film</p>
+          <h2 id="film-title" class="headline" data-copy-html="filmTitle">See it <em>in action.</em></h2>
+        </div>
+
+        <div class="film-stage" data-reveal>
+          <div class="film-frame" id="film-frame" data-state="idle">
+            <video class="film-video" id="film-video" playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+            <div class="film-cover" id="film-cover">
+              <picture>
+                <source media="(orientation: portrait)" srcset="./films/en-poster-portrait.jpg" data-film-poster="portrait">
+                <img src="./films/en-poster-landscape.jpg" alt="" data-film-poster="landscape" decoding="async">
+              </picture>
+              <button type="button" class="film-play" id="film-play" aria-label="Play the LastHit film, with sound" data-copy-attr="aria-label:filmPlayLabel">
+                <span class="film-play-inner" aria-hidden="true">
+                  <span class="film-play-disc"><svg viewBox="0 0 24 24" width="30" height="30"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></svg></span>
+                  <span class="film-play-text" data-film-label>Play the film</span>
+                </span>
+              </button>
             </div>
           </div>
         </div>
+        <p class="film-note" data-reveal data-copy="filmNote">With sound. Captions are available in the player.</p>
       </div>
     </section>
 
-    <section class="band" id="features">
-      <div class="content">
-        <div class="section-heading center">
-          <p class="eyebrow" data-copy="featuresEyebrow">What's inside</p>
-          <h2 data-copy="featuresTitle">Everything to hold on, together.</h2>
+    <!-- Your challenge -->
+    <section class="section" id="features" aria-labelledby="challenge-title">
+      <div class="wrap split">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow" data-copy="chEyebrow">Your challenge</p>
+          <h2 id="challenge-title" class="headline" data-copy-html="chTitle">Pick the habit. <em>Hold out together.</em></h2>
+          <p class="body-lg" data-copy="chBody">Smoking, drinking, sugar, screens, coffee: your group agrees on what it counts. LastHit starts the clock from the last one.</p>
         </div>
-        <div class="feature-grid">
-          <article class="feature">
-            <span class="feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
-            <h3 data-copy="f1Title">Live streak</h3>
-            <p data-copy="f1Body">The time since your last hit, down to the second, with levels to unlock along the way.</p>
-          </article>
-          <article class="feature">
-            <span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M3 18h18l-1.6-9-4.4 3.5L12 6l-3 6.5L4.6 9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
-            <h3 data-copy="f2Title">Groups and podium</h3>
-            <p data-copy="f2Body">Compare streaks with your friends. The longest live streak wears the crown.</p>
-          </article>
-          <article class="feature">
-            <span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="9" cy="10" r="1.2" fill="currentColor"/><circle cx="12" cy="10" r="1.2" fill="currentColor"/><circle cx="15" cy="10" r="1.2" fill="currentColor"/></svg></span>
-            <h3 data-copy="f3Title">Live chat</h3>
-            <p data-copy="f3Body">Messages, photos and GIFs that arrive instantly, with “typing…”, “Seen” and who's online.</p>
-          </article>
-          <article class="feature">
-            <span class="feature-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="13" y="4" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="4" y="13" width="16" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
-            <h3 data-copy="f4Title">Widgets and Dynamic Island</h3>
-            <p data-copy="f4Body">Your streak on your Home Screen, Lock Screen and in the Dynamic Island, without opening the app.</p>
-          </article>
-          <article class="feature">
-            <span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M12 3l2.4 5 5.6.8-4 3.9 1 5.5L12 15.6 7 18.2l1-5.5-4-3.9 5.6-.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
-            <h3 data-copy="f5Title">Celebrations</h3>
-            <p data-copy="f5Body">A banner the moment someone in your group slips, and a celebration at every new level.</p>
-          </article>
-          <article class="feature">
-            <span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <h3 data-copy="f6Title">Private by design</h3>
-            <p data-copy="f6Body">No ads, no tracking. Your data lives in your iCloud and in the groups you choose.</p>
-          </article>
+        <div class="habits" data-reveal aria-hidden="true">
+          <span class="habit"><i>🚬</i><b data-copy="habit1">Smoking</b></span>
+          <span class="habit"><i>🍷</i><b data-copy="habit2">Drinking</b></span>
+          <span class="habit"><i>🍬</i><b data-copy="habit3">Sugar</b></span>
+          <span class="habit"><i>📱</i><b data-copy="habit4">Screens</b></span>
+          <span class="habit"><i>☕️</i><b data-copy="habit5">Coffee</b></span>
+          <span class="habit habit-own"><i>✨</i><b data-copy="habit6">Your call</b></span>
+        </div>
+      </div>
+
+      <ol class="wrap steps" data-reveal>
+        <li><span class="step-n">1</span><h3 data-copy="h1Title">Set your starting point</h3><p data-copy="h1Body">Tell LastHit when your last hit was. The counter starts from there.</p></li>
+        <li><span class="step-n">2</span><h3 data-copy="h2Title">Invite your friends</h3><p data-copy="h2Body">Create a group and share the link. Everyone's streak shows up live.</p></li>
+        <li><span class="step-n">3</span><h3 data-copy="h3Title">Keep the flame alive</h3><p data-copy="h3Body">Unlock levels, take the crown and celebrate every milestone.</p></li>
+      </ol>
+    </section>
+
+    <!-- Live streak -->
+    <section class="section streak-section" aria-labelledby="streak-title">
+      <div class="wrap">
+        <div class="section-head center" data-reveal>
+          <p class="eyebrow" data-copy="stEyebrow">The live streak</p>
+          <h2 id="streak-title" class="headline" data-copy-html="stTitle">Every second <em>counts.</em></h2>
+          <p class="body-lg" data-copy="stBody">Days, hours, minutes and seconds since your last one, ticking live, with the next level always in sight.</p>
+        </div>
+        <div class="clock" data-reveal aria-hidden="true">
+          <div class="clock-unit"><b data-demo="days">12</b><span data-copy="clockDays">days</span></div>
+          <i class="clock-sep">:</i>
+          <div class="clock-unit"><b data-demo="h">04</b><span data-copy="mockHours">hours</span></div>
+          <i class="clock-sep">:</i>
+          <div class="clock-unit"><b data-demo="m">26</b><span data-copy="mockMinutes">minutes</span></div>
+          <i class="clock-sep">:</i>
+          <div class="clock-unit"><b data-demo="s" class="tick">08</b><span data-copy="mockSeconds">seconds</span></div>
+        </div>
+        <div class="clock-next" data-reveal aria-hidden="true">
+          <span class="clock-next-label"><span data-copy="mockNext">NEXT LEVEL</span> · <b data-demo="next">Temptation Dodger</b></span>
+          <div class="bar wide"><i data-demo="bar"></i></div>
+          <span class="clock-next-left" data-demo="left">1d 19h</span>
         </div>
       </div>
     </section>
 
-    <section class="band">
-      <div class="content spotlight">
-        <div class="spotlight-text">
-          <p class="eyebrow" data-copy="s1Eyebrow">Groups</p>
-          <h2 data-copy="s1Title">Your group, live.</h2>
-          <p data-copy="s1Body">The podium moves the moment someone hits. React with an emoji, chat, and see who's online right now.</p>
+    <!-- Levels -->
+    <section class="section levels-section" id="levels" aria-labelledby="levels-title">
+      <div class="wrap split levels-split">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow" data-copy="lvEyebrow">26 levels</p>
+          <h2 id="levels-title" class="headline" data-copy-html="lvTitle">From First Spark to <em>Hall of Fame.</em></h2>
+          <p class="body-lg" data-copy="lvBody">Twenty-six levels, from your very first day to five years. Every new one gets a celebration.</p>
         </div>
-        <div class="podium-card" aria-hidden="true">
-          <p class="podium-title"><svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M3 18h18l-1.6-9-4.4 3.5L12 6l-3 6.5L4.6 9z"/></svg><span data-copy="mockPodium">Podium</span></p>
-          <div class="podium">
-            <div class="spot second"><span class="avatar">L</span><b>Léa</b><small>12d 04h</small><div class="step">2</div></div>
-            <div class="spot first"><span class="avatar gold">M</span><b>Max</b><small>18d 06h</small><div class="step">1</div></div>
-            <div class="spot third"><span class="avatar">T</span><b>Tom</b><small>3d 11h</small><div class="step">3</div></div>
+        <div class="levelup" data-reveal aria-hidden="true">
+          <div class="confetti"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="levelup-card">
+            <span class="trophy">🏆</span>
+            <p class="levelup-kicker" data-copy="luKicker">NEW LEVEL</p>
+            <p class="levelup-name" data-copy="luName">Zen Mode</p>
+            <p class="levelup-sub" data-copy="luSub">30 days without a hit</p>
+            <span class="levelup-button" data-copy="luButton">Keep going 🔥</span>
           </div>
-          <div class="toast"><span class="avatar small">S</span><div><b data-copy="mockToastTitle">Sam just slipped 💥</b><small data-copy="mockToastBody">after 2d 7h · Friends</small></div></div>
+        </div>
+      </div>
+      <div class="ladder" data-reveal>
+        <p class="sr-only" data-copy="ladderLabel">All twenty-six levels, from day 0 to day 1,825.</p>
+        <div class="ladder-row" id="ladder-a" aria-hidden="true"></div>
+        <div class="ladder-row reverse" id="ladder-b" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Friends -->
+    <section class="section friends-section" aria-labelledby="friends-title">
+      <div class="wrap">
+        <div class="section-head center" data-reveal>
+          <p class="eyebrow" data-copy="frEyebrow">With friends</p>
+          <h2 id="friends-title" class="headline" data-copy-html="frTitle">Better <em>together.</em></h2>
+          <p class="body-lg" data-copy="frBody">Start a private group, invite only who you want, and watch the podium move live. Who keeps the crown?</p>
+        </div>
+
+        <div class="bento">
+          <article class="tile tile-podium" data-reveal>
+            <div class="tile-text">
+              <h3 data-copy="tPodiumTitle">The live podium</h3>
+              <p data-copy="tPodiumBody">The longest streak wears the crown. The ranking moves with every hit.</p>
+            </div>
+            <div class="podium" aria-hidden="true">
+              <div class="spot second"><span class="avatar a-pink">L</span><b>Léa</b><small data-span="12,4">12d 4h</small><div class="step">2</div></div>
+              <div class="spot first"><span class="crown">👑</span><span class="avatar a-orange">M</span><b>Max</b><small data-span="18,6">18d 6h</small><div class="step">1</div></div>
+              <div class="spot third"><span class="avatar a-blue">T</span><b>Tom</b><small data-span="3,11">3d 11h</small><div class="step">3</div></div>
+            </div>
+          </article>
+
+          <article class="tile tile-slip" data-reveal>
+            <div class="tile-text">
+              <h3 data-copy="tSlipTitle">Someone slips? The whole group knows.</h3>
+              <p data-copy="tSlipBody">A notification goes out to the group, and a banner shows it in the app.</p>
+            </div>
+            <div class="notifs" aria-hidden="true">
+              <div class="notif"><span class="app-dot"><img src="./assets/icon-rounded-256.png" alt="" width="30" height="30"></span><div><b data-copy="groupName">Smoke-Free Crew</b><small data-copy="slipBody">Sam just slipped 💥 after 2d 7h</small></div><time data-copy="mockNow">now</time></div>
+              <div class="notif back"><span class="app-dot"><img src="./assets/icon-rounded-256.png" alt="" width="30" height="30"></span><div><b data-copy="groupName">Smoke-Free Crew</b><small data-copy="slipChat">Max: Sam, 2 days… seriously? 😂</small></div><time data-copy="mockNow">now</time></div>
+            </div>
+          </article>
+
+          <article class="tile tile-chat" data-reveal>
+            <div class="tile-text">
+              <h3 data-copy="tChatTitle">Roast each other in the chat</h3>
+              <p data-copy="tChatBody">Reactions, replies, photos and GIFs, with typing, seen and who's online.</p>
+            </div>
+            <div class="chat" aria-hidden="true">
+              <div class="msg"><span class="avatar a-orange xs">M</span><div><small>Max</small><p class="bubble" data-copy="chat1">Sam, 2 days… seriously? 😂</p><span class="reaction">😂 2</span></div></div>
+              <div class="msg"><span class="avatar a-green xs">S</span><div><small>Sam</small><p class="bubble" data-copy="chat2">I own it 😅</p></div></div>
+              <div class="msg me"><p class="bubble" data-copy="chat3">Still holding 🔥 12 days</p></div>
+              <div class="typing"><span class="avatar a-blue xs">T</span><span class="dots"><i></i><i></i><i></i></span></div>
+            </div>
+          </article>
+
+          <article class="tile tile-stats" data-reveal>
+            <div class="tile-text">
+              <h3 data-copy="tStatsTitle">Stats, records, places</h3>
+              <p data-copy="tStatsBody">Hits month by month, your best streak, your average gap and an optional map.</p>
+            </div>
+            <div class="stats" aria-hidden="true">
+              <div class="chart">
+                <p class="chart-title" data-copy="chartTitle">Monthly hits</p>
+                <div class="bars">
+                  <span style="--v:9"><b>9</b><i></i><small data-month="0">May</small></span>
+                  <span style="--v:7"><b>7</b><i></i><small data-month="1">Jun</small></span>
+                  <span style="--v:6"><b>6</b><i></i><small data-month="2">Jul</small></span>
+                  <span style="--v:4"><b>4</b><i></i><small data-month="3">Aug</small></span>
+                  <span style="--v:3"><b>3</b><i></i><small data-month="4">Sep</small></span>
+                  <span style="--v:1"><b>1</b><i></i><small data-month="5">Oct</small></span>
+                </div>
+              </div>
+              <div class="records">
+                <p><small data-copy="recBest">Best streak</small><b data-span="12,4">12d 4h</b></p>
+                <p><small data-copy="recGap">Average gap</small><b data-span="3,6">3d 6h</b></p>
+                <p><small data-copy="recDay">Favorite day</small><b data-copy="recDayValue">Saturday</b></p>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="band">
-      <div class="content spotlight reverse">
-        <div class="spotlight-text">
+    <!-- Always in sight -->
+    <section class="section glance-section" aria-labelledby="glance-title">
+      <div class="wrap split glance-split">
+        <div class="section-head" data-reveal>
           <p class="eyebrow" data-copy="s2Eyebrow">Always in sight</p>
-          <h2 data-copy="s2Title">One glance, one tap.</h2>
-          <p data-copy="s2Body">Widgets, the Lock Screen and the Dynamic Island keep your streak in view. Log a hit from Siri, Shortcuts, the Action button or Control Center.</p>
+          <h2 id="glance-title" class="headline" data-copy-html="glTitle">One glance, <em>one tap.</em></h2>
+          <p class="body-lg" data-copy="s2Body">Widgets, the Lock Screen and the Dynamic Island keep your streak in view. Log a hit from Siri, Shortcuts, the Action button or Control Center.</p>
+          <ul class="tags" aria-label="Where your streak shows up" data-copy-attr="aria-label:tagsLabel">
+            <li data-copy="tag1">Home Screen widgets</li>
+            <li data-copy="tag2">Lock Screen</li>
+            <li data-copy="tag3">Dynamic Island</li>
+            <li data-copy="tag4">Live Activity</li>
+            <li data-copy="tag5">Siri &amp; Shortcuts</li>
+            <li data-copy="tag6">Control Center</li>
+          </ul>
         </div>
-        <div class="lock-card" aria-hidden="true">
-          <p class="lock-time">9:41</p>
-          <div class="live-activity">
-            <span class="la-flame"><img src="./assets/icon-rounded-256.png" alt="" width="40" height="40"></span>
-            <div><small data-copy="mockLive2">Live streak</small><b id="demo-relative">12 days, 4 hours</b><span class="la-level" id="demo-level-2">Hot Streak</span></div>
+
+        <div class="glance-visual" data-reveal aria-hidden="true">
+          <div class="device device-lock">
+            <div class="island-live">
+              <span class="isl-flame"></span>
+              <span class="isl-expanded"><b>LastHit</b><small data-demo="level">Hot Streak</small></span>
+              <span class="isl-clock" data-demo="clock">04:26:08</span>
+            </div>
+            <div class="device-screen lock-screen">
+              <p class="lock-date" data-demo="date">Monday, November 2</p>
+              <p class="lock-time">9:41</p>
+              <div class="live-activity">
+                <span class="la-icon"><img src="./assets/icon-rounded-256.png" alt="" width="40" height="40"></span>
+                <div><small data-copy="mockLive2">Live streak</small><b data-demo="relative">12 days, 4 hours</b><span data-demo="level">Hot Streak</span></div>
+              </div>
+              <span class="lock-btn left"><svg viewBox="0 0 24 24" width="14" height="14"><path fill="currentColor" d="M9 2h6l-1 6h3l-6 14 1-9H8z"/></svg></span>
+              <span class="lock-btn right"><svg viewBox="0 0 24 24" width="14" height="14"><path fill="currentColor" d="M9 5 7.5 7H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2.5L15 5zm3 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg></span>
+              <span class="home-bar"></span>
+            </div>
+          </div>
+          <div class="widgets">
+            <div class="widget-sm">
+              <div class="ring big"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" /><circle class="ring-fill" cx="22" cy="22" r="18" pathLength="100" /></svg><img src="./assets/icon-rounded-256.png" alt="" width="34" height="34"></div>
+              <b data-demo="days">12</b><span data-demo="daysLabel">days</span>
+            </div>
+            <div class="widget-md">
+              <p data-copy="groupName">Smoke-Free Crew</p>
+              <div class="mini-podium">
+                <span><i class="avatar a-pink xs">L</i><small data-span="12">12d</small></span>
+                <span class="lead"><i class="avatar a-orange xs">M</i><small data-span="18">18d</small></span>
+                <span><i class="avatar a-blue xs">T</i><small data-span="3">3d</small></span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="band" id="how">
-      <div class="content">
-        <div class="section-heading center">
-          <p class="eyebrow" data-copy="howEyebrow">How it works</p>
-          <h2 data-copy="howTitle">Three steps, no fuss.</h2>
+    <!-- Privacy promise -->
+    <section class="section promise-section" aria-labelledby="promise-title">
+      <div class="wrap">
+        <div class="section-head center" data-reveal>
+          <p class="eyebrow" data-copy="f6Title">Private by design</p>
+          <h2 id="promise-title" class="headline" data-copy-html="pvTitle">No ads. No tracking. <em>Nothing to sell.</em></h2>
         </div>
-        <ol class="steps-grid">
-          <li><span>1</span><h3 data-copy="h1Title">Set your starting point</h3><p data-copy="h1Body">Tell LastHit when your last hit was. The counter starts from there.</p></li>
-          <li><span>2</span><h3 data-copy="h2Title">Invite your friends</h3><p data-copy="h2Body">Create a group and share the link. Everyone's streak shows up live.</p></li>
-          <li><span>3</span><h3 data-copy="h3Title">Keep the flame alive</h3><p data-copy="h3Body">Unlock levels, take the crown and celebrate every milestone.</p></li>
-        </ol>
-        <div class="center-cta">
-          <a class="button primary" href="https://apps.apple.com/app/id6785927095"><span data-copy="ctaStore">Download on the App Store</span></a>
+        <div class="promise-grid">
+          <article class="promise" data-reveal>
+            <span class="promise-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .6-8A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+            <h3 data-copy="pv1Title">Your iCloud</h3>
+            <p data-copy="pv1Body">Your data is stored on your device and in Apple's iCloud, and shared only with your groups and accepted friends.</p>
+          </article>
+          <article class="promise" data-reveal>
+            <span class="promise-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="7" r="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="17" r="2" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+            <h3 data-copy="pv2Title">Your choices</h3>
+            <p data-copy="pv2Body">Private mode, place sharing, detailed stats, online status: you decide what your group sees.</p>
+          </article>
+          <article class="promise" data-reveal>
+            <span class="promise-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3 data-copy="pv3Title">No third parties</h3>
+            <p data-copy="pv3Body">No advertising SDKs, no third-party analytics, no data brokers. Only GIF search goes through GIPHY.</p>
+          </article>
         </div>
+        <p class="center-link" data-reveal><a class="text-link" href="#privacy" data-copy="pvLink">Read the privacy policy</a></p>
       </div>
     </section>
 
-    <section class="band soft" id="support">
-      <div class="content">
-        <div class="section-heading">
+    <!-- Final call -->
+    <section class="cta-section" aria-labelledby="cta-title">
+      <div class="wrap cta-inner" data-reveal>
+        <img class="cta-icon" src="./assets/last-hit-icon.png" alt="" width="112" height="112" loading="lazy">
+        <h2 id="cta-title" class="display small" data-copy-html="ctaTitle">Ready? <em>Start the clock.</em></h2>
+        <p class="body-lg" data-copy="ctaBody">Free on iPhone. Invite your friends and keep the streak alive.</p>
+        <a class="button store" href="https://apps.apple.com/app/id6785927095">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.3 0 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.2zM13.9 5.3c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>
+          <span class="store-text"><small data-copy="storeSmall">Download on the</small><b>App Store</b></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Support -->
+    <section class="section legal soft" id="support" aria-labelledby="support-title">
+      <div class="wrap">
+        <div class="section-head">
           <p class="eyebrow" data-copy="helpEyebrow">Help</p>
-          <h2 data-copy="supportTitle">LastHit support</h2>
-          <p data-copy="supportIntro">Tell us what happened and include your iPhone model and iOS version when reporting a bug.</p>
+          <h2 id="support-title" class="headline sm" data-copy="supportTitle">LastHit support</h2>
+          <p class="body" data-copy="supportIntro">Tell us what happened and include your iPhone model and iOS version when reporting a bug.</p>
         </div>
         <div class="support-layout">
           <div class="contact-panel">
@@ -221,27 +445,29 @@
       </div>
     </section>
 
-    <section class="band" id="delete-account">
-      <div class="content narrow">
+    <!-- Account deletion -->
+    <section class="section legal" id="delete-account" aria-labelledby="delete-title">
+      <div class="wrap narrow">
         <p class="eyebrow" data-copy="accountEyebrow">Account control</p>
-        <h2 data-copy="deleteTitle">Delete your LastHit account</h2>
-        <p data-copy="deleteIntro">You can permanently delete your account directly inside LastHit:</p>
-        <ol class="steps">
+        <h2 id="delete-title" class="headline sm" data-copy="deleteTitle">Delete your LastHit account</h2>
+        <p class="body" data-copy="deleteIntro">You can permanently delete your account directly inside LastHit:</p>
+        <ol class="delete-steps">
           <li data-copy="deleteStep1">Open LastHit and tap your profile picture.</li>
           <li data-copy="deleteStep2">Open Settings and scroll to the Account section.</li>
           <li data-copy="deleteStep3">Tap Delete account and confirm.</li>
         </ol>
-        <p data-copy="deleteEffect">This removes your profile, reserved LastHit ID, hits, messages, group memberships and the groups you created from iCloud. The action cannot be undone.</p>
-        <p data-copy="deleteHelp">If you cannot access the app, email support from the address above and describe the account you want removed.</p>
+        <p class="body" data-copy="deleteEffect">This removes your profile, reserved LastHit ID, hits, messages, group memberships and the groups you created from iCloud. The action cannot be undone.</p>
+        <p class="body" data-copy="deleteHelp">If you cannot access the app, email support from the address above and describe the account you want removed.</p>
       </div>
     </section>
 
-    <section class="band soft" id="privacy">
-      <div class="content policy">
-        <div class="section-heading">
+    <!-- Privacy policy -->
+    <section class="section legal soft" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap">
+        <div class="section-head">
           <p class="eyebrow" data-copy="privacyEyebrow">Effective November 1, 2026</p>
-          <h2 data-copy="privacyTitle">Privacy policy</h2>
-          <p data-copy="privacyIntro">LastHit is built around private groups and clear choices about what you share.</p>
+          <h2 id="privacy-title" class="headline sm" data-copy="privacyTitle">Privacy policy</h2>
+          <p class="body" data-copy="privacyIntro">LastHit is built around private groups and clear choices about what you share.</p>
         </div>
         <div class="policy-grid">
           <article><h3 data-copy="collectTitle">Information we process</h3><p data-copy="collectBody">Your display name and unique ID, optional profile photo, hit and streak history (with an optional rating), group memberships, friends, the messages, photos and GIFs you send in group and private chats, reactions, optional place information you attach to a hit, and, when enabled, your online, typing and read status.</p></article>
@@ -259,18 +485,20 @@
     </section>
   </main>
 
-  <footer>
-    <div class="content footer-content">
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
       <div class="footer-brand">
-        <img src="./assets/icon-rounded-256.png" alt="" width="28" height="28">
+        <img src="./assets/icon-rounded-256.png" alt="" width="30" height="30" loading="lazy">
         <span>LastHit</span>
+        <small data-copy="footerTagline">Keep the streak alive.</small>
       </div>
-      <nav class="footer-links" aria-label="Footer">
+      <nav class="footer-links" aria-label="Footer" data-copy-attr="aria-label:footerLabel">
         <a href="#support" data-copy="navSupport">Support</a>
         <a href="#privacy" data-copy="navPrivacy">Privacy</a>
         <a href="#delete-account" data-copy="navDelete">Delete account</a>
+        <a href="https://apps.apple.com/app/id6785927095">App Store</a>
       </nav>
-      <p>&copy; 2026 Geoffrey Guerin. <span data-copy="rights">All rights reserved.</span></p>
+      <p class="copyright">&copy; 2026 Geoffrey Guerin. <span data-copy="rights">All rights reserved.</span></p>
     </div>
   </footer>
 </body>
